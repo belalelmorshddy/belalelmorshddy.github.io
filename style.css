@@ -467,6 +467,7 @@ html[lang="ar"] .campaign-title { letter-spacing: 0; }
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: clamp(8px, 1.1vw, 16px);
 }
+.grid--natural { align-items: start; }
 .tile {
     position: relative;
     display: block;
