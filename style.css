@@ -699,3 +699,201 @@ html[dir="rtl"] .lb-prev svg, html[dir="rtl"] .lb-next svg { transform: scaleX(-
     [data-reveal] { opacity: 1; transform: none; transition: none; }
     .tile img { transition: none; }
 }
+
+/* ---------------------------------------------------------------
+   Rhythm pass: one idea per screen, centred type, more air,
+   chapter openers per campaign, pill labels, phone menu.
+   Later rules here override the earlier layout on purpose.
+   --------------------------------------------------------------- */
+
+/* section heads: centred, bigger --------------------------------- */
+.section { padding-block: clamp(76px, 11vw, 168px); }
+
+.section-head {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+    margin-block-end: clamp(34px, 4.6vw, 66px);
+}
+.section-head h2 { font-size: clamp(38px, 5.2vw, 88px); line-height: 1.02; }
+.section-head .idx { font-size: 11px; letter-spacing: 0.22em; }
+
+/* pill labels ---------------------------------------------------- */
+.pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 16px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    background: var(--paper-2);
+    color: var(--ink);
+    font-size: 12px;
+    line-height: 1;
+    white-space: nowrap;
+}
+
+/* work intro: centred -------------------------------------------- */
+.work-intro {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 14px;
+    margin-block-end: clamp(10px, 2vw, 26px);
+}
+.work-intro p { max-width: 58ch; margin-inline: auto; }
+
+/* hero: title card, then a strip of the work --------------------- */
+.hero-inner {
+    width: 100%;
+    max-width: var(--max);
+    margin: 0 auto;
+    padding-inline: var(--pad);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.hero-inner .hero-kicker { justify-content: center; margin-block-end: clamp(14px, 2vw, 26px); }
+.hero-inner .hero-name { font-size: clamp(46px, 8.4vw, 130px); }
+html[lang="ar"] .hero-inner .hero-name { font-size: clamp(50px, 8.6vw, 130px); }
+.hero-inner .hero-role { max-width: 44ch; margin-inline: auto; }
+
+.hero-strip {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(8px, 1vw, 14px);
+    width: 100%;
+    max-width: 660px;
+    margin-block-start: clamp(26px, 4vw, 52px);
+}
+.hero-strip .hero-shot,
+.hero-strip .hero-shot--2,
+.hero-strip .hero-shot--3 {
+    position: static;
+    inset: auto;
+    width: 100%;
+    margin: 0;
+    margin-block: 0;
+    margin-inline: 0;
+    box-shadow: none;
+    display: block;
+}
+.hero-strip .hero-shot img { aspect-ratio: 1 / 1; }
+
+/* hero foot: centred -------------------------------------------- */
+.hero-foot {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 18px;
+    margin-block-start: clamp(18px, 3vw, 30px);
+}
+.hero-foot .hero-lede { max-width: 62ch; }
+
+/* campaign openers: a screen of their own ------------------------ */
+.campaign { margin-block-end: clamp(64px, 9vw, 132px); }
+
+.campaign-head {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: clamp(10px, 1.5vw, 20px);
+    min-height: clamp(300px, 46svh, 520px);
+    padding-block: clamp(20px, 4vw, 44px);
+    border: 0;
+    margin-block-end: clamp(22px, 3vw, 40px);
+}
+.campaign-head::after {
+    content: "";
+    position: absolute;
+    inset-block-end: 0;
+    inset-inline: 0;
+    margin-inline: auto;
+    width: min(160px, 24vw);
+    height: 1px;
+    background: var(--ink);
+    opacity: 0.35;
+}
+.campaign-num { font-size: 11px; letter-spacing: 0.24em; }
+.campaign-title { font-size: clamp(26px, 3.6vw, 54px); font-weight: 900; line-height: 1.12; max-width: 22ch; }
+.campaign-desc {
+    margin: 0;
+    max-width: 54ch;
+    margin-inline: auto;
+    font-size: clamp(15px, 0.5vw + 13px, 18px);
+    line-height: 1.75;
+}
+.campaign-meta { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-block-start: clamp(6px, 1vw, 12px); }
+
+/* header: active section + phone menu ---------------------------- */
+.head-nav a { position: relative; }
+.head-nav a.is-active { color: var(--ink); font-weight: 700; }
+.head-nav a.is-active::after {
+    content: "";
+    position: absolute;
+    inset-inline: 0;
+    inset-block-end: -6px;
+    height: 2px;
+    background: var(--accent);
+}
+.menu-btn { display: none; }
+
+@media (max-width: 720px) {
+    .site-head { flex-wrap: wrap; }
+    .menu-btn {
+        display: inline-flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 5px;
+        width: 34px;
+        height: 34px;
+        margin-inline-start: 4px;
+    }
+    .menu-btn span {
+        display: block;
+        width: 18px;
+        height: 2px;
+        background: var(--ink);
+        transition: transform 0.3s var(--ease);
+    }
+    .site-head.is-menu {
+        background: var(--paper);
+        box-shadow: 0 1px 0 var(--line);
+    }
+    .site-head.is-menu .menu-btn span:first-child { transform: translateY(3.5px) rotate(45deg); }
+    .site-head.is-menu .menu-btn span:last-child { transform: translateY(-3.5px) rotate(-45deg); }
+    .site-head.is-menu .head-nav {
+        display: flex;
+        order: 5;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        width: 100%;
+        margin-block-start: 12px;
+        padding-block: 2px 6px;
+        border-block-start: 1px solid var(--line);
+    }
+    .site-head.is-menu .head-nav a {
+        padding: 13px 2px;
+        font-size: 16px;
+        border-block-end: 1px solid var(--line);
+    }
+    .site-head.is-menu .head-nav a.is-active::after { display: none; }
+
+    .hero {
+        min-height: 100svh;
+        justify-content: center;
+        gap: clamp(18px, 4vw, 26px);
+        padding-block: 92px 30px;
+    }
+    .hero-foot { margin-block-start: 0; }
+    .hero-strip { max-width: 100%; }
+    .hero-strip .hero-shot--3 { display: block; }
+    .campaign-head { min-height: 0; padding-block: 30px 32px; }
+    .campaign-title { font-size: clamp(26px, 7.4vw, 40px); }
+}

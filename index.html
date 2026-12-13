@@ -24,33 +24,32 @@
     <b><span class="ar">بلال المرشدي</span><span class="en">Belal Elmorshdy</span></b>
     <span class="ltr">Portfolio</span>
   </a>
-  <nav class="head-nav" aria-label="Sections">
+  <nav class="head-nav" id="site-nav" aria-label="Sections">
     <a href="#work"><span class="ar">العمل</span><span class="en">Work</span></a>
     <a href="#about"><span class="ar">عني</span><span class="en">About</span></a>
     <a href="#services"><span class="ar">بشتغل إيه</span><span class="en">Services</span></a>
     <a href="#contact"><span class="ar">تواصل</span><span class="en">Contact</span></a>
   </nav>
   <button class="lang-toggle" type="button" data-lang-toggle aria-label="Switch language">EN</button>
+  <button class="menu-btn" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-nav" aria-label="القائمة"><span></span><span></span></button>
 </header>
 
 <main id="top">
   <section class="hero">
-    <div class="hero-grid">
-      <div class="hero-copy">
-        <div class="hero-kicker">
-          <span class="dot" aria-hidden="true"></span>
-          <p class="eyebrow"><span class="ar">مصمم سوشيال ميديا — الإسكندرية</span><span class="en">Social media designer — Alexandria</span></p>
-        </div>
-        <h1 class="hero-name">
-          <span class="line"><span class="ar">بلال</span><span class="en">Belal</span></span>
-          <span class="line"><span class="ar">المرشدي</span><span class="en">Elmorshdy</span></span>
-        </h1>
-        <p class="hero-role">
-          <span class="ar">بصمّم محتوى بيوقّف السكرول، ويبيع. <em>ست سنين على صفحات براندات، من الفكرة للبوست المنشور.</em></span>
-          <span class="en">I design social content that stops the scroll and sells. <em>Six years on brand pages, from the idea to the published post.</em></span>
-        </p>
+    <div class="hero-inner">
+      <div class="hero-kicker">
+        <span class="dot" aria-hidden="true"></span>
+        <p class="eyebrow"><span class="ar">مصمم سوشيال ميديا — الإسكندرية</span><span class="en">Social media designer — Alexandria</span></p>
       </div>
-      <div class="hero-media">
+      <h1 class="hero-name">
+        <span class="line"><span class="ar">بلال</span><span class="en">Belal</span></span>
+        <span class="line"><span class="ar">المرشدي</span><span class="en">Elmorshdy</span></span>
+      </h1>
+      <p class="hero-role">
+        <span class="ar">بصمّم محتوى بيوقّف السكرول، ويبيع. <em>ست سنين على صفحات براندات، من الفكرة للبوست المنشور.</em></span>
+        <span class="en">I design social content that stops the scroll and sells. <em>Six years on brand pages, from the idea to the published post.</em></span>
+      </p>
+      <div class="hero-strip">
       <figure class="hero-shot hero-shot--1">
         <img class="" src="assets/img/baladi-carousel-cover-640.webp" srcset="assets/img/baladi-carousel-cover-640.webp 640w, assets/img/baladi-carousel-cover-1080.webp 1080w" sizes="(max-width: 900px) 45vw, 30vw" alt="بلدي صح، غلاف كاروسيل الأسعار" loading="eager" decoding="async" width="1080" height="1350" fetchpriority="high" data-parallax="0.05">
       </figure>
@@ -75,7 +74,7 @@
 
   <section class="section" id="about">
     <div class="wrap">
-      <div class="section-head">
+      <div class="section-head" data-reveal>
         <span class="idx">01</span>
         <h2><span class="ar">عني</span><span class="en">About</span></h2>
       </div>
@@ -102,23 +101,27 @@
 
   <section class="section" id="work">
     <div class="wrap">
-      <div class="section-head">
+      <div class="section-head" data-reveal>
         <span class="idx">02</span>
         <h2><span class="ar">أعمال مختارة</span><span class="en">Selected work</span></h2>
       </div>
       <div class="work-intro">
         <p><span class="ar">اثنا عشر حملة، كل واحدة بسياقها: التيزر، الكاروسيل، السلسلة الرمضانية، وعروض الفرع. دوس على أي تصميم تشوفه أكبر.</span>
         <span class="en">Twelve campaigns, each with its context: the teaser, the carousel, the Ramadan series, the in-store offers. Tap any design to see it larger.</span></p>
-        <p class="eyebrow"><span class="ar">فتح الله ماركت — ٢٠٢٥ / ٢٠٢٦</span><span class="en">Fathalla Market — 2025 / 2026</span></p>
+        <p class="pill"><span class="ar">فتح الله ماركت — ٢٠٢٥ / ٢٠٢٦</span><span class="en">Fathalla Market — 2025 / 2026</span></p>
       </div>
 
       <article class="campaign" id="c-butcher-week">
         <header class="campaign-head" data-reveal>
           <span class="campaign-num">01</span>
           <h3 class="campaign-title"><span class="ar">حملة الجزارة البلدي — أسواق فتح الله</span><span class="en">Baladi butcher week — Fathalla Market</span></h3>
-          <span class="campaign-count"><span class="ar">10 تصاميم</span><span class="en">10 designs</span></span>
+          <p class="campaign-desc"><span class="ar">حملة أسبوع الجزارة: عروض بأسعار على كل قطع اللحمة، والتصميم والكوبي من أول التيزر لحد آخر سلايد سعر.</span><span class="en">A butcher-week campaign: offer pricing across the whole butchery, with the design and copy from the teaser to the last price card.</span></p>
+          <div class="campaign-meta">
+            <span class="pill"><span class="ar">أسواق فتح الله</span><span class="en">Fathalla Market</span></span>
+            <span class="pill"><span class="ar">10 تصاميم</span><span class="en">10 designs</span></span>
+            <span class="pill"><span class="ar">٢٠٢٥ / ٢٠٢٦</span><span class="en">2025 / 2026</span></span>
+          </div>
         </header>
-        <p class="campaign-desc" data-reveal><span class="ar">حملة أسبوع الجزارة: عروض بأسعار على كل قطع اللحمة، والتصميم والكوبي من أول التيزر لحد آخر سلايد سعر.</span><span class="en">A butcher-week campaign: offer pricing across the whole butchery, with the design and copy from the teaser to the last price card.</span></p>
         <div class="grid grid--natural">
           <button class="tile" type="button" data-title="السفرة جاهزة.. مين يكسب؟" data-note-ar="تيزر الحملة: السفرة جاهزة وسؤال مفتوح قبل ما أي سعر ينزل." data-note-en="The campaign teaser: the table is set and the question is open before any price appears." aria-label="السفرة جاهزة.. مين يكسب؟">
           <img class="" src="assets/img/butcher-week-01-640.webp" srcset="assets/img/butcher-week-01-640.webp 640w, assets/img/butcher-week-01-1080.webp 1080w" sizes="(max-width: 560px) 46vw, (max-width: 1000px) 31vw, 460px" alt="Warm orange kitchen with a wooden cutting board and an Arabic teaser headline asking who wins" loading="lazy" decoding="async" width="1080" height="1350">
@@ -157,9 +160,13 @@
         <header class="campaign-head" data-reveal>
           <span class="campaign-num">02</span>
           <h3 class="campaign-title"><span class="ar">فيثير — رقائق الأرز</span><span class="en">Feather Rice Cakes</span></h3>
-          <span class="campaign-count"><span class="ar">10 تصاميم</span><span class="en">10 designs</span></span>
+          <p class="campaign-desc"><span class="ar">حملة إطلاق منتج جديد: عشر تصاميم كلها مبنية على فكرة واحدة، الخفّة. من الباك الطاير على ريشة لحد عرض بحجم أكبر من الرف في الممر.</span><span class="en">A new-product launch: ten designs built on a single idea, lightness. From the pack floating on a feather to an in-store display bigger than the shelf.</span></p>
+          <div class="campaign-meta">
+            <span class="pill"><span class="ar">أسواق فتح الله</span><span class="en">Fathalla Market</span></span>
+            <span class="pill"><span class="ar">10 تصاميم</span><span class="en">10 designs</span></span>
+            <span class="pill"><span class="ar">٢٠٢٥ / ٢٠٢٦</span><span class="en">2025 / 2026</span></span>
+          </div>
         </header>
-        <p class="campaign-desc" data-reveal><span class="ar">حملة إطلاق منتج جديد: عشر تصاميم كلها مبنية على فكرة واحدة، الخفّة. من الباك الطاير على ريشة لحد عرض بحجم أكبر من الرف في الممر.</span><span class="en">A new-product launch: ten designs built on a single idea, lightness. From the pack floating on a feather to an in-store display bigger than the shelf.</span></p>
         <div class="grid">
           <button class="tile" type="button" data-title="خفيف كالريشة" data-note-ar="إطلاق فيثير: الباك طاير على ريشة مع رشة لبن، وفكرة الخفّة واضحة من غير كلام كتير." data-note-en="Launch creative for Feather Rice Cakes: the pack floating on a feather with a milk splash, selling the lightness promise." aria-label="خفيف كالريشة">
           <img class="" src="assets/img/feather-launch-sky-640.webp" srcset="assets/img/feather-launch-sky-640.webp 640w, assets/img/feather-launch-sky-1080.webp 1080w" sizes="(max-width: 560px) 46vw, (max-width: 1000px) 31vw, 460px" alt="Feather Rice Cakes pack floating on a white feather against a blue sky with a milk splash" loading="lazy" decoding="async" width="1080" height="1350">
@@ -198,9 +205,13 @@
         <header class="campaign-head" data-reveal>
           <span class="campaign-num">03</span>
           <h3 class="campaign-title"><span class="ar">بلدي — لحوم طازجة</span><span class="en">Baladi fresh meat</span></h3>
-          <span class="campaign-count"><span class="ar">6 تصاميم</span><span class="en">6 designs</span></span>
+          <p class="campaign-desc"><span class="ar">تيزر قبل الإطلاق، وبعده كاروسيل أسعار من ثمانية سلايدات، كله على تخطيط واحد يتكرر: صورة اللحمة، تاج السعر، ونفس المكان للبراند.</span><span class="en">A pre-launch teaser, then an eight-slide price carousel on one repeatable layout: the cut, the hanging price tag, the same room for the brand.</span></p>
+          <div class="campaign-meta">
+            <span class="pill"><span class="ar">أسواق فتح الله</span><span class="en">Fathalla Market</span></span>
+            <span class="pill"><span class="ar">6 تصاميم</span><span class="en">6 designs</span></span>
+            <span class="pill"><span class="ar">٢٠٢٥ / ٢٠٢٦</span><span class="en">2025 / 2026</span></span>
+          </div>
         </header>
-        <p class="campaign-desc" data-reveal><span class="ar">تيزر قبل الإطلاق، وبعده كاروسيل أسعار من ثمانية سلايدات، كله على تخطيط واحد يتكرر: صورة اللحمة، تاج السعر، ونفس المكان للبراند.</span><span class="en">A pre-launch teaser, then an eight-slide price carousel on one repeatable layout: the cut, the hanging price tag, the same room for the brand.</span></p>
         <div class="grid">
           <button class="tile" type="button" data-title="تيزر بلدي" data-note-ar="تيزر قبل الإطلاق، وتاج السعر فاضي عن قصد." data-note-en="Pre-launch teaser for the Baladi fresh meat line, the price tag left blank on purpose." aria-label="تيزر بلدي">
           <img class="" src="assets/img/baladi-teaser-640.webp" srcset="assets/img/baladi-teaser-640.webp 640w, assets/img/baladi-teaser-1080.webp 1080w" sizes="(max-width: 560px) 46vw, (max-width: 1000px) 31vw, 460px" alt="Fresh beef steaks under the Arabic teaser line Get your recipe ready, Baladi is coming, with an empty price tag" loading="lazy" decoding="async" width="1080" height="1350">
@@ -227,9 +238,13 @@
         <header class="campaign-head" data-reveal>
           <span class="campaign-num">04</span>
           <h3 class="campaign-title"><span class="ar">مفيش حاجة ناقصة — رمضان</span><span class="en">Nothing&#x27;s Missing — Ramadan</span></h3>
-          <span class="campaign-count"><span class="ar">4 تصاميم</span><span class="en">4 designs</span></span>
+          <p class="campaign-desc"><span class="ar">سلسلة رمضانية لركن اللحوم والدواجن والعصاير، بستايل الفانوس والإضاءة الدافية اللي ماشي على كل سلايد.</span><span class="en">A Ramadan series for the fresh counters and drinks, with the lantern styling and warm light carried across every slide.</span></p>
+          <div class="campaign-meta">
+            <span class="pill"><span class="ar">أسواق فتح الله</span><span class="en">Fathalla Market</span></span>
+            <span class="pill"><span class="ar">4 تصاميم</span><span class="en">4 designs</span></span>
+            <span class="pill"><span class="ar">٢٠٢٥ / ٢٠٢٦</span><span class="en">2025 / 2026</span></span>
+          </div>
         </header>
-        <p class="campaign-desc" data-reveal><span class="ar">سلسلة رمضانية لركن اللحوم والدواجن والعصاير، بستايل الفانوس والإضاءة الدافية اللي ماشي على كل سلايد.</span><span class="en">A Ramadan series for the fresh counters and drinks, with the lantern styling and warm light carried across every slide.</span></p>
         <div class="grid">
           <button class="tile" type="button" data-title="مفيش حاجة ناقصة: الجزارة" data-note-ar="هيرو السلسلة: الجزارة بشكل شارع رمضاني بالفوانيس." data-note-en="Series hero: the fresh butcher counter staged as a lantern-lit street scene for Ramadan." aria-label="مفيش حاجة ناقصة: الجزارة">
           <img class="" src="assets/img/nm-butcher-scene-640.webp" srcset="assets/img/nm-butcher-scene-640.webp 640w, assets/img/nm-butcher-scene-1080.webp 1080w" sizes="(max-width: 560px) 46vw, (max-width: 1000px) 31vw, 460px" alt="Fresh meat cuts at a butcher counter staged as a lantern-lit street scene for Ramadan" loading="lazy" decoding="async" width="1080" height="1350">
@@ -250,9 +265,13 @@
         <header class="campaign-head" data-reveal>
           <span class="campaign-num">05</span>
           <h3 class="campaign-title"><span class="ar">المطبخ الطازج والوجبات</span><span class="en">Fresh kitchen and ready meals</span></h3>
-          <span class="campaign-count"><span class="ar">7 تصاميم</span><span class="en">7 designs</span></span>
+          <p class="campaign-desc"><span class="ar">عروض الوجبات الجاهزة: سعر مكتوب بوضوح، صورة أكل حقيقية، والقيمة تبان من أول نظرة.</span><span class="en">Ready-meal offers: the price written plain, real food photography, and the value readable at a glance.</span></p>
+          <div class="campaign-meta">
+            <span class="pill"><span class="ar">أسواق فتح الله</span><span class="en">Fathalla Market</span></span>
+            <span class="pill"><span class="ar">7 تصاميم</span><span class="en">7 designs</span></span>
+            <span class="pill"><span class="ar">٢٠٢٥ / ٢٠٢٦</span><span class="en">2025 / 2026</span></span>
+          </div>
         </header>
-        <p class="campaign-desc" data-reveal><span class="ar">عروض الوجبات الجاهزة: سعر مكتوب بوضوح، صورة أكل حقيقية، والقيمة تبان من أول نظرة.</span><span class="en">Ready-meal offers: the price written plain, real food photography, and the value readable at a glance.</span></p>
         <div class="grid">
           <button class="tile" type="button" data-title="وجبة كاملة" data-note-ar="وجبة الفراخ المشوية بـ٢٥٠ جنيه، والسعر يبان من أول نظرة." data-note-en="Value post for the rotisserie chicken family meal from the in-store oven." aria-label="وجبة كاملة">
           <img class="" src="assets/img/complete-meal-640.webp" srcset="assets/img/complete-meal-640.webp 640w, assets/img/complete-meal-1080.webp 1080w" sizes="(max-width: 560px) 46vw, (max-width: 1000px) 31vw, 460px" alt="Rotisserie chicken with rice, salad and baladi bread under the headline A Complete Meal, Only 250 EGP" loading="lazy" decoding="async" width="1080" height="1350">
@@ -282,9 +301,13 @@
         <header class="campaign-head" data-reveal>
           <span class="campaign-num">06</span>
           <h3 class="campaign-title"><span class="ar">دليل قطع اللحمة</span><span class="en">Butcher cut guides</span></h3>
-          <span class="campaign-count"><span class="ar">تصميمين</span><span class="en">2 designs</span></span>
+          <p class="campaign-desc"><span class="ar">بوستات بتعلّم العميل: كل قطعة لحم والطبق اللي تصلح له، نسخة عربية ونسخة إنجليزية.</span><span class="en">Teaching posts: each cut matched to the dish it belongs in, one Arabic, one English.</span></p>
+          <div class="campaign-meta">
+            <span class="pill"><span class="ar">أسواق فتح الله</span><span class="en">Fathalla Market</span></span>
+            <span class="pill"><span class="ar">تصميمين</span><span class="en">2 designs</span></span>
+            <span class="pill"><span class="ar">٢٠٢٥ / ٢٠٢٦</span><span class="en">2025 / 2026</span></span>
+          </div>
         </header>
-        <p class="campaign-desc" data-reveal><span class="ar">بوستات بتعلّم العميل: كل قطعة لحم والطبق اللي تصلح له، نسخة عربية ونسخة إنجليزية.</span><span class="en">Teaching posts: each cut matched to the dish it belongs in, one Arabic, one English.</span></p>
         <div class="grid">
           <button class="tile" type="button" data-title="كل أكلة وليها قطاعتها" data-note-ar="كل قطعة لحم وطبقها: شوي، طواجن، وتتبيل. النسخة العربية." data-note-en="Arabic-first post matching each fresh beef cut to its dish: grilling, stews and marinating." aria-label="كل أكلة وليها قطاعتها">
           <img class="" src="assets/img/meat-cuts-arabic-640.webp" srcset="assets/img/meat-cuts-arabic-640.webp 640w, assets/img/meat-cuts-arabic-1080.webp 1080w" sizes="(max-width: 560px) 46vw, (max-width: 1000px) 31vw, 460px" alt="Three arrangements of fresh beef cuts with Arabic labels for grilling, stews and marinating" loading="lazy" decoding="async" width="1080" height="1350">
@@ -299,9 +322,13 @@
         <header class="campaign-head" data-reveal>
           <span class="campaign-num">07</span>
           <h3 class="campaign-title"><span class="ar">الشوكولاتة والحلويات</span><span class="en">Confectionery</span></h3>
-          <span class="campaign-count"><span class="ar">4 تصاميم</span><span class="en">4 designs</span></span>
+          <p class="campaign-desc"><span class="ar">سلسلة للحلويات والشوكولاتة، بمنتج حقيقي وستايل لامع من غير ما يبان مصطنع.</span><span class="en">A confectionery series: real product, glossy styling that never looks fake.</span></p>
+          <div class="campaign-meta">
+            <span class="pill"><span class="ar">أسواق فتح الله</span><span class="en">Fathalla Market</span></span>
+            <span class="pill"><span class="ar">4 تصاميم</span><span class="en">4 designs</span></span>
+            <span class="pill"><span class="ar">٢٠٢٥ / ٢٠٢٦</span><span class="en">2025 / 2026</span></span>
+          </div>
         </header>
-        <p class="campaign-desc" data-reveal><span class="ar">سلسلة للحلويات والشوكولاتة، بمنتج حقيقي وستايل لامع من غير ما يبان مصطنع.</span><span class="en">A confectionery series: real product, glossy styling that never looks fake.</span></p>
         <div class="grid">
           <button class="tile" type="button" data-title="أحلى مع بعض" data-note-ar="شوكولاتة وويفر: كادبوري وجالاكسي وكيت كات ووِكس مِكس." data-note-en="Chocolate and wafer showcase across Cadbury, Galaxy, KitKat and the Wix-Mix range." aria-label="أحلى مع بعض">
           <img class="" src="assets/img/better-together-640.webp" srcset="assets/img/better-together-640.webp 640w, assets/img/better-together-1080.webp 1080w" sizes="(max-width: 560px) 46vw, (max-width: 1000px) 31vw, 460px" alt="Hands sharing a wafer between Cadbury, Galaxy, KitKat and Wix-Mix bars under the headline Better Together" loading="lazy" decoding="async" width="1080" height="1350">
@@ -322,9 +349,13 @@
         <header class="campaign-head" data-reveal>
           <span class="campaign-num">08</span>
           <h3 class="campaign-title"><span class="ar">العودة للمدارس</span><span class="en">Back to School</span></h3>
-          <span class="campaign-count"><span class="ar">5 تصاميم</span><span class="en">5 designs</span></span>
+          <p class="campaign-desc"><span class="ar">موسم العودة للمدارس: شنط وزمازم ولانش بوكس وأدوات، بستايل واحد على خمس بوستات.</span><span class="en">The school season: bags, bottles, lunch boxes and stationery, one styling across five posts.</span></p>
+          <div class="campaign-meta">
+            <span class="pill"><span class="ar">أسواق فتح الله</span><span class="en">Fathalla Market</span></span>
+            <span class="pill"><span class="ar">5 تصاميم</span><span class="en">5 designs</span></span>
+            <span class="pill"><span class="ar">٢٠٢٥ / ٢٠٢٦</span><span class="en">2025 / 2026</span></span>
+          </div>
         </header>
-        <p class="campaign-desc" data-reveal><span class="ar">موسم العودة للمدارس: شنط وزمازم ولانش بوكس وأدوات، بستايل واحد على خمس بوستات.</span><span class="en">The school season: bags, bottles, lunch boxes and stationery, one styling across five posts.</span></p>
         <div class="grid">
           <button class="tile" type="button" data-title="شنط جديدة وبداية جديدة" data-note-ar="شنط المدرسة في مشهد فصل دراسي." data-note-en="Backpacks in a classroom scene for the Back to School season." aria-label="شنط جديدة وبداية جديدة">
           <img class="" src="assets/img/school-bags-640.webp" srcset="assets/img/school-bags-640.webp 640w, assets/img/school-bags-1080.webp 1080w" sizes="(max-width: 560px) 46vw, (max-width: 1000px) 31vw, 460px" alt="Two children with new backpacks in a classroom under the headline New Bags, New Beginnings" loading="lazy" decoding="async" width="1080" height="1350">
@@ -348,9 +379,13 @@
         <header class="campaign-head" data-reveal>
           <span class="campaign-num">09</span>
           <h3 class="campaign-title"><span class="ar">الصيف</span><span class="en">Summer</span></h3>
-          <span class="campaign-count"><span class="ar">4 تصاميم</span><span class="en">4 designs</span></span>
+          <p class="campaign-desc"><span class="ar">موسم الصيف، من فواكه البحر لسهاري الشاطئ، بستايل خارجي مختلف عن بوستات الفرع.</span><span class="en">The summer season, from beach fruit to beach-day flat-lays, a register away from the in-store posts.</span></p>
+          <div class="campaign-meta">
+            <span class="pill"><span class="ar">أسواق فتح الله</span><span class="en">Fathalla Market</span></span>
+            <span class="pill"><span class="ar">4 تصاميم</span><span class="en">4 designs</span></span>
+            <span class="pill"><span class="ar">٢٠٢٥ / ٢٠٢٦</span><span class="en">2025 / 2026</span></span>
+          </div>
         </header>
-        <p class="campaign-desc" data-reveal><span class="ar">موسم الصيف، من فواكه البحر لسهاري الشاطئ، بستايل خارجي مختلف عن بوستات الفرع.</span><span class="en">The summer season, from beach fruit to beach-day flat-lays, a register away from the in-store posts.</span></p>
         <div class="grid">
           <button class="tile" type="button" data-title="أساسيات يوم البحر" data-note-ar="فلات لاي على الرمل: صن بلوك ونظارة وشنطة قش." data-note-en="Summer essentials flat-lay on the sand, a different register from the store content." aria-label="أساسيات يوم البحر">
           <img class="" src="assets/img/beach-essentials-640.webp" srcset="assets/img/beach-essentials-640.webp 640w, assets/img/beach-essentials-1080.webp 1080w" sizes="(max-width: 560px) 46vw, (max-width: 1000px) 31vw, 460px" alt="Sunscreen, sunglasses, a straw bag and beach items on sand by the water under the headline Beach Day Essentials" loading="lazy" decoding="async" width="1080" height="1350">
@@ -371,9 +406,13 @@
         <header class="campaign-head" data-reveal>
           <span class="campaign-num">10</span>
           <h3 class="campaign-title"><span class="ar">المناسبات</span><span class="en">Calendar moments</span></h3>
-          <span class="campaign-count"><span class="ar">3 تصاميم</span><span class="en">3 designs</span></span>
+          <p class="campaign-desc"><span class="ar">بوستات المناسبات: العيد، ذكرى ٦ أكتوبر، ويوم الصحة العالمي.</span><span class="en">Calendar moments: Eid, 6 October, World Health Day.</span></p>
+          <div class="campaign-meta">
+            <span class="pill"><span class="ar">أسواق فتح الله</span><span class="en">Fathalla Market</span></span>
+            <span class="pill"><span class="ar">3 تصاميم</span><span class="en">3 designs</span></span>
+            <span class="pill"><span class="ar">٢٠٢٥ / ٢٠٢٦</span><span class="en">2025 / 2026</span></span>
+          </div>
         </header>
-        <p class="campaign-desc" data-reveal><span class="ar">بوستات المناسبات: العيد، ذكرى ٦ أكتوبر، ويوم الصحة العالمي.</span><span class="en">Calendar moments: Eid, 6 October, World Health Day.</span></p>
         <div class="grid">
           <button class="tile" type="button" data-title="حلويات العيد" data-note-ar="كهك وبقلاوة مع تهنئة العيد." data-note-en="Eid greeting post around the bakery kahk and baklava range." aria-label="حلويات العيد">
           <img class="" src="assets/img/eid-baklava-640.webp" srcset="assets/img/eid-baklava-640.webp 640w, assets/img/eid-baklava-1080.webp 1080w" sizes="(max-width: 560px) 46vw, (max-width: 1000px) 31vw, 460px" alt="A table of kahk and baklava under the Arabic greeting Eid Fitr Mubarak" loading="lazy" decoding="async" width="1080" height="1350">
@@ -391,9 +430,13 @@
         <header class="campaign-head" data-reveal>
           <span class="campaign-num">11</span>
           <h3 class="campaign-title"><span class="ar">مشروبات وبقالة وإلكترونيات</span><span class="en">Drinks, pantry and tech</span></h3>
-          <span class="campaign-count"><span class="ar">5 تصاميم</span><span class="en">5 designs</span></span>
+          <p class="campaign-desc"><span class="ar">مشروبات وعصاير ومنتجات بقالة، وإلكترونيات من بيسوس وإنفينكس وريفرسونج.</span><span class="en">Drinks and pantry lines, plus electronics from Baseus, Infinix and Riversong.</span></p>
+          <div class="campaign-meta">
+            <span class="pill"><span class="ar">أسواق فتح الله</span><span class="en">Fathalla Market</span></span>
+            <span class="pill"><span class="ar">5 تصاميم</span><span class="en">5 designs</span></span>
+            <span class="pill"><span class="ar">٢٠٢٥ / ٢٠٢٦</span><span class="en">2025 / 2026</span></span>
+          </div>
         </header>
-        <p class="campaign-desc" data-reveal><span class="ar">مشروبات وعصاير ومنتجات بقالة، وإلكترونيات من بيسوس وإنفينكس وريفرسونج.</span><span class="en">Drinks and pantry lines, plus electronics from Baseus, Infinix and Riversong.</span></p>
         <div class="grid">
           <button class="tile" type="button" data-title="اختار نكهتك" data-note-ar="العصاير بنكهاتها مع الفواكه الطازة." data-note-en="Juice range showcase across the bottled flavors." aria-label="اختار نكهتك">
           <img class="" src="assets/img/choose-your-flavor-640.webp" srcset="assets/img/choose-your-flavor-640.webp 640w, assets/img/choose-your-flavor-1080.webp 1080w" sizes="(max-width: 560px) 46vw, (max-width: 1000px) 31vw, 460px" alt="Juice bottles arranged with fresh fruit under the headline Choose Your Flavor" loading="lazy" decoding="async" width="1080" height="1350">
@@ -417,9 +460,13 @@
         <header class="campaign-head" data-reveal>
           <span class="campaign-num">12</span>
           <h3 class="campaign-title"><span class="ar">داخل الفرع</span><span class="en">In-store</span></h3>
-          <span class="campaign-count"><span class="ar">تصميمين</span><span class="en">2 designs</span></span>
+          <p class="campaign-desc"><span class="ar">تفعيلات جوّه الفرع ولحظات تسوّق حقيقية، مش استوديو.</span><span class="en">Activations inside the store and real shopping moments, not studio setups.</span></p>
+          <div class="campaign-meta">
+            <span class="pill"><span class="ar">أسواق فتح الله</span><span class="en">Fathalla Market</span></span>
+            <span class="pill"><span class="ar">تصميمين</span><span class="en">2 designs</span></span>
+            <span class="pill"><span class="ar">٢٠٢٥ / ٢٠٢٦</span><span class="en">2025 / 2026</span></span>
+          </div>
         </header>
-        <p class="campaign-desc" data-reveal><span class="ar">تفعيلات جوّه الفرع ولحظات تسوّق حقيقية، مش استوديو.</span><span class="en">Activations inside the store and real shopping moments, not studio setups.</span></p>
         <div class="grid">
           <button class="tile" type="button" data-title="تفعيل ريتش لاند" data-note-ar="تفعيل بروموتر في فرع الرحاب، خميس وجمعة." data-note-en="In-store promoter activation for Rich Land at the Rehab branch, Thursdays and Fridays." aria-label="تفعيل ريتش لاند">
           <img class="" src="assets/img/rich-land-640.webp" srcset="assets/img/rich-land-640.webp 640w, assets/img/rich-land-1080.webp 1080w" sizes="(max-width: 560px) 46vw, (max-width: 1000px) 31vw, 460px" alt="A promoter between branded Rich Land stands in a supermarket aisle with an Arabic announcement for the Rehab branch" loading="lazy" decoding="async" width="1080" height="1350">
@@ -435,7 +482,7 @@
 
   <section class="section" id="services">
     <div class="wrap">
-      <div class="section-head">
+      <div class="section-head" data-reveal>
         <span class="idx">03</span>
         <h2><span class="ar">بشتغل إيه</span><span class="en">What I do</span></h2>
       </div>
@@ -461,7 +508,7 @@
 
   <section class="contact" id="contact">
     <div class="wrap">
-      <div class="section-head">
+      <div class="section-head" data-reveal>
         <span class="idx">04</span>
         <h2><span class="ar">يلا نشتغل</span><span class="en">Let's work</span></h2>
       </div>

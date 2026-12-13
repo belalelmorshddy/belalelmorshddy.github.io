@@ -101,6 +101,38 @@
         revealEls.forEach(function (el) { el.classList.add("is-in"); });
     }
 
+    /* ---------- section nav --------------------------------------------- */
+    var navLinks = [].slice.call(document.querySelectorAll(".head-nav a[href^='#']"));
+    var navTargets = navLinks.map(function (a) {
+        return document.getElementById(a.getAttribute("href").slice(1));
+    });
+    if ("IntersectionObserver" in window && navTargets.some(Boolean)) {
+        var spy = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+                if (!entry.isIntersecting) return;
+                navLinks.forEach(function (a, i) {
+                    a.classList.toggle("is-active", navTargets[i] === entry.target);
+                });
+            });
+        }, { rootMargin: "-45% 0px -45% 0px", threshold: 0 });
+        navTargets.forEach(function (t) { if (t) spy.observe(t); });
+    }
+
+    /* ---------- phone menu ------------------------------------------------ */
+    var menuBtn = document.querySelector("[data-menu-toggle]");
+    if (menuBtn && head) {
+        menuBtn.addEventListener("click", function () {
+            var open = head.classList.toggle("is-menu");
+            menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+        });
+        [].slice.call(document.querySelectorAll(".head-nav a")).forEach(function (a) {
+            a.addEventListener("click", function () {
+                head.classList.remove("is-menu");
+                menuBtn.setAttribute("aria-expanded", "false");
+            });
+        });
+    }
+
     /* ---------- lightbox ------------------------------------------------- */
     var lb = document.querySelector(".lightbox");
     var tiles = [].slice.call(document.querySelectorAll(".tile"));
