@@ -677,6 +677,7 @@ html[dir="rtl"] .contact-link:hover .v svg { transform: scaleX(-1) translate(3px
     font-size: 11px;
     letter-spacing: 0.16em;
     color: rgba(242, 239, 233, 0.6);
+    direction: ltr;
 }
 .lb-btn svg { width: 15px; height: 15px; }
 html[dir="rtl"] .lb-prev svg, html[dir="rtl"] .lb-next svg { transform: scaleX(-1); }
