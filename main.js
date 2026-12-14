@@ -7,30 +7,6 @@
     var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     var wide = window.matchMedia("(min-width: 720px)");
 
-    /* ---------- language ------------------------------------------------ */
-    var toggle = document.querySelector("[data-lang-toggle]");
-    var STORE = "be-lang";
-
-    function applyLang(lang) {
-        doc.lang = lang;
-        doc.dir = lang === "ar" ? "rtl" : "ltr";
-        if (toggle) {
-            toggle.textContent = lang === "ar" ? "EN" : "ع";
-            toggle.setAttribute("aria-label", lang === "ar" ? "Switch to English" : "التبديل إلى العربية");
-        }
-        try { localStorage.setItem(STORE, lang); } catch (e) {}
-    }
-
-    var saved = null;
-    try { saved = localStorage.getItem(STORE); } catch (e) {}
-    if (saved === "en" || saved === "ar") applyLang(saved);
-
-    if (toggle) {
-        toggle.addEventListener("click", function () {
-            applyLang(doc.lang === "ar" ? "en" : "ar");
-        });
-    }
-
     /* ---------- header, progress, parallax ------------------------------ */
     var head = document.querySelector(".site-head");
     var bar = document.querySelector(".progress");
@@ -151,9 +127,14 @@
         lbImg.src = img.getAttribute("data-full") || img.src;
         lbImg.alt = img.alt;
         lbTitle.textContent = tile.getAttribute("data-title") || "";
-        lbNote.textContent = doc.lang === "ar"
-            ? (tile.getAttribute("data-note-ar") || "")
-            : (tile.getAttribute("data-note-en") || "");
+        lbNote.textContent = tile.getAttribute("data-note-ar") || "";
+        var enNote = tile.getAttribute("data-note-en") || "";
+        if (enNote) {
+            var enSpan = document.createElement("span");
+            enSpan.className = "lb-note-en ltr";
+            enSpan.textContent = enNote;
+            lbNote.appendChild(enSpan);
+        }
         lbCount.textContent = (index + 1) + " / " + tiles.length;
     }
 
@@ -195,8 +176,5 @@
         else if (e.key === "ArrowLeft") step(doc.dir === "rtl" ? 1 : -1);
     });
 
-    /* keep the note language in sync while the box is open */
-    if (toggle) toggle.addEventListener("click", function () {
-        if (lb.classList.contains("is-open")) paint();
-    });
+
 })();
